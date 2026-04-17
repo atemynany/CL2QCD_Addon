@@ -1,0 +1,32 @@
+# CL2QCD su3heatbath input — pure-gauge SU(3), no fermions.
+# Exact key names follow CL2QCD's sample_input format. Double-check against
+# the sample files in your CL2QCD clone (sample_input/) after you build it,
+# and adjust if any key differs on your branch.
+
+# Lattice
+nt = 8
+ns = 16
+
+# Gauge action
+beta = 5.96
+
+# Start: "cold", "hot", or "continue" (needs sourcefile for continue)
+startcondition = hot
+# sourcefile = /path/to/previous/conf
+
+# Monte Carlo sweep counts (per measurement interval)
+thermalizationsteps = 2000
+heatbathsteps       = 1
+overrelaxsteps      = 4
+
+# Total outer iterations: one "step" = heatbathsteps + overrelaxsteps
+writefrequency = 10       # write observables every N steps
+savefrequency  = 100      # save a gauge config every N steps
+savepointfrequency = 1000 # checkpoint every N steps (for restarts)
+
+# RNG
+host_seed = 1337
+
+# Output
+# Note: CL2QCD writes configurations into the current working directory by
+# default. The job script cd's into $CONFIG_DIR so outputs land there.

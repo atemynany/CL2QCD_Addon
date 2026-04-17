@@ -1,0 +1,12 @@
+bin/
+build/
+*.o
+*.a
+*.dSYM/
+.DS_Store
+logs/
+ensembles/
+*.ildg
+*.conf
+*.log
+.claude/
