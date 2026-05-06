@@ -1,0 +1,30 @@
+# CL2QCD su3heatbath input — L=16, T=16, beta=6.0, periodic BC.
+# Key names verified against /home/mesonqcd/public/eichberg/cl2qcd/sample_input/input_su3heatbath
+# and the binary's --help output.
+
+# Lattice
+nSpace=16
+nTime=16
+
+# Hardware (GPU partition)
+useGPU=1
+nDevices=1
+precision=64
+
+# Physics
+beta=6.0
+startCondition=cold
+
+# Monte Carlo
+nThermalizationSteps=500
+nHeatbathSteps=5000
+nOverrelaxationSteps=4
+
+# I/O — 4-digit numbering matches what meas_topcharge_su3 expects (conf_su3.%04d)
+onlineMeasureEvery=1
+createCheckpointEvery=50
+overwriteTemporaryCheckpointEvery=10
+nDigitsInConfCheckpoint=4
+
+# RNG
+hostSeed=12345

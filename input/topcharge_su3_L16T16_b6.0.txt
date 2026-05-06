@@ -1,0 +1,13 @@
+# Topcharge measurement params for the L=16, T=16, beta=6.0 ensemble.
+# Read by meas_topcharge_su3 (sibling project).
+# Note: T, L, config_dir, output_file are filled in by the SLURM script.
+
+start_conf 50
+end_conf 5000
+conf_step 50
+
+smear_steps 20
+smear_alpha 0.3
+
+boundary periodic
+exclude_boundary_slices 0
